@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ESNext", // Versión de JS a la que se traduce
+    "module": "NodeNext", // Cómo se manejan los módulos
+    "moduleResolution": "NodeNext",
+    "outDir": "./dist", // Dónde se guarda el código procesado
+    "strict": true, // Tipado estricto (la gracia de usar TS)
+    "esModuleInterop": true, // Permite importar librerías CommonJS como si fueran ES6
+    "skipLibCheck": true // Acelera la compilación
+  },
+  "include": ["src/*/"] // Dónde está tu código fuente
+}
